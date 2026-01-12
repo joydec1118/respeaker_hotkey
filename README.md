@@ -1,0 +1,1 @@
+實作respeaker 語音辨識hotkey功能(vosk)
